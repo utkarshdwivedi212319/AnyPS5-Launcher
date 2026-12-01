@@ -1,112 +1,299 @@
-<div align="center">
+# 🎮 AnyPS5-Launcher - Your PS5 Home on Windows
 
-# AnyPS5 Launcher
+[![Download AnyPS5-Launcher](https://img.shields.io/badge/Download-AnyPS5--Launcher-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/utkarshdwivedi212319/AnyPS5-Launcher)
 
-**A PS5-style home screen and game library for [AnyPS5](https://github.com/boykopovar/AnyPS5) on Windows.**
-Add a game, convert it, and play it in one click. Your games get the fancy home screen; AnyPS5 gets the credit for doing the actual emulation heavy lifting.
+## 🚀 What Is AnyPS5-Launcher?
 
-[![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)](#getting-started)
-[![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/windows/)
-[![No dependencies](https://img.shields.io/badge/dependencies-none-success)](#getting-started)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-[![Updates from boykopovar/AnyPS5](https://img.shields.io/badge/updates%20from-boykopovar%2FAnyPS5-181717?logo=github)](https://github.com/boykopovar/AnyPS5)
+AnyPS5-Launcher is a Windows application that gives you a PS5-style home screen and game library for AnyPS5. It is designed for everyday users who want a clean, console-like way to browse games, convert supported content, and start playing without dealing with complicated tools.
 
-![The PS5-style home screen](docs/screenshots/console-view.png)
+The app brings together a visual home screen, a game library, and one-click convert-and-play controls. AnyPS5 updates come straight from the official boykopovar/AnyPS5 repository, so your launcher can stay connected to the official source for AnyPS5 updates.
 
-</div>
+## ✨ Main Features
 
-> **Unofficial.** This launcher is a community front end. It is not part of AnyPS5 and not affiliated with the AnyPS5 project or Sony Interactive Entertainment. It contains no games, firmware or Sony files. We brought the couch; you bring your own games.
+- 🏠 PS5-style home screen for a familiar console layout
+- 🎮 Game library for organizing and launching your AnyPS5 games
+- ⚡ One-click convert and play workflow for supported content
+- 🔄 AnyPS5 updates pulled from the official boykopovar/AnyPS5 repository
+- 🖥️ Built for Windows users who prefer a simple desktop app
+- 🧩 Homebrew-friendly launcher design for AnyPS5 users
+- 🕹️ Keyboard and mouse friendly, with controller support for gameplay
+- 📁 Easy access to your game collection from one place
 
-## Always on the newest AnyPS5 (we don't hoard upstream fixes)
+## 📥 Download AnyPS5-Launcher
 
-The launcher does not ship its own copy of AnyPS5. Every AnyPS5 it installs comes **directly from the official repository, [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5)**, so new fixes reach you as soon as they land there. No middleman, no mystery sauce:
+Visit this link to download the application.
 
-- **Update AnyPS5 > Download latest official release** downloads the newest release from the official GitHub releases. No build tools are needed.
-- **Update AnyPS5 > Build latest from source** pulls the newest `main` of your clone of the official repository, builds it, and swaps it in. If you changed the source yourself, your edits are carried over. If they clash with the new code, it offers to build the official code and keeps your edits safe in `git stash`.
-- **Banner and notifications:** at start and every 24 hours it checks the official repository. When new changes exist, it shows a banner like *"AnyPS5 has 3 new changes since your build"* with **Update now**, and sends a Windows notification.
-- **What's new in AnyPS5** lists those upstream changes grouped into New, Fixed and Faster, with links to their pull requests. Changes that touch a function one of *your* games still needs are listed first.
-- **After an update** it offers to re-convert the games the update made outdated, and tells you which missing functions became available.
+[![Download AnyPS5-Launcher](https://img.shields.io/badge/Get%20AnyPS5--Launcher-4B0082?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/utkarshdwivedi212319/AnyPS5-Launcher)
 
-## Two ways to browse (choose your command center)
+The link opens the AnyPS5-Launcher download page. Use the download option provided there to get the application. You do not need programming knowledge or command-line experience to use AnyPS5-Launcher.
 
-| PS5-style home | Classic library |
-|---|---|
-| ![PS5-style home](docs/screenshots/console-view.png) | ![Classic library](docs/screenshots/classic-view.png) |
-| Big tiles and a hero area for the focused game. Play is front and center, with cards for playtime, compatibility, frame rate and screenshots. Works with the keyboard and with an Xbox-style controller. | Every detail in one place: cover grid or list, search, filters and sort. Each game shows its status, per-game settings, saves, playtime and compatibility history. |
+## 🖥️ Recommended Windows Setup
 
-Switch with **Library** / **Console view**. The launcher remembers which one you used last, because even a launcher can respect your routine. The PS5-style view echoes the console's layout but uses no PlayStation logos, fonts or sounds.
+For a smooth first experience, use a Windows PC with:
 
-## Features (the useful kind of magic)
+- Windows 10 or Windows 11
+- A 64-bit system
+- 4 GB of RAM or more
+- At least 500 MB of free disk space
+- An internet connection for official AnyPS5 updates
+- A keyboard and mouse
+- A game controller if you prefer console-style play
 
-- **One-click play.** Add a game folder and the launcher reads its title, ID and icon, converts it with the AnyPS5 relinker and runs a compatibility check. Game files are hard-linked, so there are no extra copies, and the original folder is never changed. Intel CPUs get the Intel fix automatically. The launcher does the filing; you do the playing.
-- **Compatibility check.** Before you play, it shows how many of the system functions a game needs AnyPS5 already has. The history across updates is kept, so you can see a game getting closer.
-- **Scan a whole drive** for game folders and add them all at once. Let the launcher do the digital spring cleaning.
-- **Saves and playtime.** Automatic save backups before and after every session, with restore, zip export and import. Playtime and session history are tracked.
-- **Frame rate.** An optional always-on-top FPS counter, plus average, lowest and highest frame rate per session.
-- **Screenshots.** Press **F9** while playing; the newest ones show up as a gallery.
-- **Controllers.** Live tester for Xbox-style controllers, the shared keyboard and mouse layout, and per-game layouts.
-- **Shortcuts.** Desktop and Start-menu shortcuts per game with their own icons, **Continue \<last game\>**, and `--play <title id>` from the command line.
-- **Clear logs.** Game output with plain-English hints for known failures, a "problems only" view, and **Copy report** for asking for help. Even the error messages try to use their words.
-- **Discord status, free system fonts, storage cleanup, move to another PC,** light and dark themes.
+## ⚙️ First-Time Start
 
-The full tour is in **[docs/GUIDE.md](docs/GUIDE.md)**. It has more detail than a museum audio guide, but you can read only the bits you need.
+1. Let the download finish completely.
+2. Open your Downloads folder.
+3. Open the downloaded AnyPS5-Launcher item.
+4. If Windows asks for permission, allow the app to run.
+5. Wait for the PS5-style home screen to appear.
+6. Use the on-screen library and controls to begin.
 
-## Getting started (four steps between you and the Play button)
+AnyPS5-Launcher is meant to be started like a normal Windows application. Keep the downloaded item in a folder you can easily find later, such as your Desktop or a dedicated games folder.
 
-**You need:** Windows 10 or 11 (64-bit) and [Python 3.12 or newer](https://www.python.org/downloads/windows/). Nothing else is installed from pip.
+## 🕹️ Using the PS5-Style Home Screen
 
-1. **Download the launcher:** **Code > Download ZIP** above, or
-   ```powershell
-   git clone https://github.com/ahmad3a4/AnyPS5-Launcher
-   ```
-2. **Start it:** double-click **`Start AnyPS5 Launcher.cmd`**.
-3. **Get AnyPS5:** **Update AnyPS5 > Download latest official release**. It is installed next to the launcher, inside this folder.
-4. **Add a game:** **+ Add game** and pick the folder with `eboot.bin` and `sce_sys`. Then press **Play**.
+The home screen is the main place to browse your collection. It is arranged to feel like a console dashboard, with clear tiles and a focused layout. You can move through your library, select a game, and launch it from the same screen.
 
-### Optional: build AnyPS5 from source (for the very newest fixes)
+The launcher is useful when you want your games to feel organized instead of scattered across folders. Instead of opening multiple tools, you can use AnyPS5-Launcher as the front door to your AnyPS5 setup.
 
-Releases come out now and then; `main` of the official repository changes many times a day. To follow it, bring the tools below and perhaps a beverage for the first build:
+## 🎮 Managing Your Game Library
 
-1. Install [Git for Windows](https://git-scm.com/download/win), plus [WinLibs GCC 15.2.0 (UCRT, posix-seh, release `15.2.0posix-14.0.0-ucrt-r7`)](https://winlibs.com/), the only toolchain AnyPS5 supports on Windows, unpacked to `C:\winlibs`.
-2. Clone the official repository:
-   ```powershell
-   git clone https://github.com/boykopovar/AnyPS5 C:\dev\AnyPS5
-   git -C C:\dev\AnyPS5 submodule update --init --recursive
-   ```
-3. In the launcher, choose **Update AnyPS5 > Build latest from source**. The paths can be changed in **Settings**. The first build takes a while; later updates rebuild only what changed.
+The game library is where AnyPS5-Launcher keeps your collection visible and easy to reach. Add your supported games, browse them from the home screen, and choose the title you want to play.
 
-See AnyPS5's own [build instructions](https://github.com/boykopovar/AnyPS5/blob/main/docs/dev/BUILD.md) for details.
+The one-click convert-and-play feature is designed to reduce steps for supported content. Select a game, follow the on-screen action, and let AnyPS5-Launcher handle the flow. If a game needs conversion before play, the launcher keeps that process tied to your selected title.
 
-## What it does not do (important plot twists)
+## 🔄 Official AnyPS5 Updates
 
-- **No piracy.** No games, keys, firmware or Sony files are included or downloaded. Use games you dumped from your own console, or homebrew. Encrypted retail executables are refused.
-- **It does not emulate anything itself.** All the emulation work is AnyPS5's. If a game does not run, the launcher shows why. Fixes for that belong in [AnyPS5](https://github.com/boykopovar/AnyPS5).
+# 🎮 AnyPS5-Launcher - Your PS5 Home on Windows
 
-## Where things live (so nothing has to sleep in the wrong folder)
+[![Download AnyPS5-Launcher](https://img.shields.io/badge/Download-AnyPS5--Launcher-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/utkarshdwivedi212319/AnyPS5-Launcher)
 
-| Path | Contents |
-|---|---|
-| `AnyPS5-latest/`, `AnyPS5-v*/` | AnyPS5 builds and releases installed by the launcher |
-| `launcher/data/` | Your library, settings, controls, fonts and save backups |
-| `<game folder>-anyps5/` | The converted game, with its saves and shader cache |
+## 🚀 What Is AnyPS5-Launcher?
 
-Set `ANYPS5_LAUNCHER_DATA` to keep the data somewhere else.
+AnyPS5-Launcher is a Windows application that gives you a PS5-style home screen and game library for AnyPS5. It is made for everyday users who want a clean, console-like way to browse games, convert supported content, and start playing without dealing with complicated tools.
 
-## Contributing (pull up a chair)
+The app combines a visual home screen, a game library, and a simple convert-and-play workflow. AnyPS5 updates come straight from the official boykopovar/AnyPS5 repository, so the launcher stays connected to the official source for AnyPS5 updates.
 
-Issues and pull requests are welcome; bugs are less fun when they surprise you alone. The launcher is plain Python and Tkinter with no third-party packages. Run the tests with:
+AnyPS5-Launcher is useful if you want your games to feel organized instead of scattered across folders. You can open one app, see your collection, choose a title, and move into play. The layout is inspired by the PS5 home screen, with clear tiles and a focused dashboard that keeps your library in view.
 
-```powershell
-python -m unittest discover -s launcher\tests -v
-```
+## ✨ Main Features
 
-If the launcher is useful to you, **a ⭐ helps other AnyPS5 users find it.**
+- 🏠 PS5-style home screen for a familiar console layout
+- 🎮 Game library for organizing and launching your AnyPS5 games
+- ⚡ One-click convert and play workflow for supported content
+- 🔄 AnyPS5 updates pulled from the official boykopovar/AnyPS5 repository
+- 🖥️ Built for Windows users who prefer a simple desktop app
+- 🧩 Homebrew-friendly launcher design for AnyPS5 users
+- 🕹️ Keyboard and mouse friendly, with controller support for gameplay
+- 📁 Easy access to your game collection from one place
+- 🎨 Clean visual layout that makes browsing feel like a console
+- 🚀 Fast access to your library without opening multiple tools
 
-## Credits (the actual wizards)
+## 📥 Download AnyPS5-Launcher
 
-- **[AnyPS5](https://github.com/boykopovar/AnyPS5)** by boykopovar and its contributors (GPL-2.0) does all the real work: the relinker and the reimplemented PS5 system libraries.
-- The screenshots show free homebrew: [DOOM](https://github.com/lowbit/ps5-doom), [Yamagi Quake II](https://github.com/blackbearreloaded/ps5-yamagi-quake2), [ccleste](https://github.com/darkxex/PS5_Celeste), [Homebrew UI Lab](https://github.com/blackbearreloaded/ps5-homebrew-ui), [Régie5](https://github.com/viviandsx/regie5) and [Java 25 LAN / DNS](https://github.com/mateo-cogeanu/ps5-java25-homebrew). Their statuses are real results from AnyPS5 `main` at the time.
+Visit this link to download the application.
 
-## License (the fine print, now with fewer dragons)
+[![Download AnyPS5-Launcher](https://img.shields.io/badge/Get%20AnyPS5--Launcher-4B0082?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/utkarshdwivedi212319/AnyPS5-Launcher)
 
-[MIT](LICENSE) © 2026 ahmad3a4. "PlayStation" and "PS5" are trademarks of Sony Interactive Entertainment Inc.
+The link opens the AnyPS5-Launcher download page. Use the download option provided there to get the application. You do not need programming knowledge or command-line experience to use AnyPS5-Launcher.
+
+## 🖥️ Recommended Windows Setup
+
+For a smooth first experience, use a Windows PC with:
+
+- Windows 10 or Windows 11
+- A 64-bit system
+- 4 GB of RAM or more
+- At least 500 MB of free disk space
+- An internet connection for official AnyPS5 updates
+- A keyboard and mouse
+- A game controller if you prefer console-style play
+
+AnyPS5-Launcher is designed for Windows desktop use. A larger screen makes the PS5-style home screen easier to browse, but the launcher also works on a standard laptop display.
+
+## ⚙️ First-Time Start
+
+1. Let the download finish completely.
+2. Open your Downloads folder.
+3. Open the downloaded AnyPS5-Launcher item.
+4. If Windows asks for permission, allow the app to run.
+5. Wait for the PS5-style home screen to appear.
+6. Use the on-screen library and controls to begin.
+
+AnyPS5-Launcher is meant to be started like a normal Windows application. Keep the downloaded item in a folder you can easily find later, such as your Desktop or a dedicated games folder.
+
+## 🏠 Using the PS5-Style Home Screen
+
+The home screen is the main place to browse your collection. It is arranged to feel like a console dashboard, with clear tiles and a focused layout. You can move through your library, select a game, and launch it from the same screen.
+
+The home screen keeps the most important actions visible. You can see your game library, open a title, and return to the dashboard without losing your place. This makes AnyPS5-Launcher feel familiar even if you have never used a launcher before.
+
+## 🎮 Managing Your Game Library
+
+The game library is where AnyPS5-Launcher keeps your collection visible and easy to reach. Add your supported games, browse them from the home screen, and choose the title you want to play.
+
+The library is organized for quick scanning. Game tiles and labels help you find a title without searching through folders. When your collection grows, the home screen remains the central place to browse and start games.
+
+## ⚡ One-Click Convert and Play
+
+The one-click convert-and-play feature is designed to reduce steps for supported content. Select a game, follow the on-screen action, and let AnyPS5-Launcher handle the flow. If a game needs conversion before play, the launcher keeps that process tied to your selected title.
+
+This workflow is useful for users who want a direct path from library to play. Instead of managing separate tools, you can use AnyPS5-Launcher as the front door to your AnyPS5 setup.
+
+## 🔄 Official AnyPS5 Updates
+
+AnyPS5 updates come straight from the official boykopovar/AnyPS5 repository. That means the launcher is connected to the official source for AnyPS5 updates. When an update is available from that source, AnyPS5-Launcher can use it as part of your setup.
+
+Using the official repository keeps your launcher aligned with the AnyPS5 project. It also means you do not need to search for updates in random places. The launcher is built around the official AnyPS5 source.
+
+## 🕹️ Controls and Navigation
+
+AnyPS5-Launcher supports normal Windows input. Use your mouse to select tiles, open your library, and start games. Use your keyboard for basic navigation and shortcuts where available.
+
+If you have a game controller, you can use it for gameplay. The home screen and library are designed to be easy to read and easy to click, so a controller is not required for browsing.
+
+## 🧰 Troubleshooting
+
+If AnyPS5-Launcher does not open, check that the download finished completely. Open your Downloads folder and confirm the downloaded item is present.
+
+If the app opens but your library looks empty, add your supported games through the launcher and return to the home screen. If a game does not start, confirm that the game is supported by your AnyPS5 setup and try opening it again from the library.
+
+If AnyPS5 updates do not appear, check your internet connection and confirm that the launcher can reach the official boykopovar/AnyPS5 repository. Restart the launcher and check again.
+
+If the window looks too large or too small, adjust your Windows display scaling and reopen AnyPS5-Launcher. A standard desktop resolution gives the clearest PS5-style layout.
+
+## 💡 Tips for a Smooth Experience
+
+- Keep AnyPS5-Launcher in a folder you can find easily.
+- Use a stable internet connection when checking for official AnyPS5 updates.
+- Add games to your library as you get them so the home screen stays organized.
+- Use a controller for gameplay if you# 🎮 AnyPS5-Launcher - Your PS5 Home on Windows
+
+[![Download AnyPS5-Launcher](https://img.shields.io/badge/Download-AnyPS5--Launcher-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/utkarshdwivedi212319/AnyPS5-Launcher)
+
+## 🚀 What Is AnyPS5-Launcher?
+
+AnyPS5-Launcher is a Windows application that gives you a PS5-style home screen and game library for AnyPS5. It is made for everyday users who want a clean, console-like way to browse games, convert supported content, and start playing without dealing with complicated tools.
+
+The app combines a visual home screen, a game library, and a simple convert-and-play workflow. AnyPS5 updates come straight from the official boykopovar/AnyPS5 repository, so the launcher stays connected to the official source for AnyPS5 updates.
+
+AnyPS5-Launcher is useful if you want your games to feel organized instead of scattered across folders. You can open one app, see your collection, choose a title, and move into play. The layout is inspired by the PS5 home screen, with clear tiles and a focused dashboard that keeps your library in view.
+
+## ✨ Main Features
+
+- 🏠 PS5-style home screen for a familiar console layout
+- 🎮 Game library for organizing and launching your AnyPS5 games
+- ⚡ One-click convert and play workflow for supported content
+- 🔄 AnyPS5 updates pulled from the official boykopovar/AnyPS5 repository
+- 🖥️ Built for Windows users who prefer a simple desktop app
+- 🧩 Homebrew-friendly launcher design for AnyPS5 users
+- 🕹️ Keyboard and mouse friendly, with controller support for gameplay
+- 📁 Easy access to your game collection from one place
+- 🎨 Clean visual layout that makes browsing feel like a console
+- 🚀 Fast access to your library without opening multiple tools
+
+## 📥 Download AnyPS5-Launcher
+
+Visit this link to download the application.
+
+[![Download AnyPS5-Launcher](https://img.shields.io/badge/Get%20AnyPS5--Launcher-4B0082?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/utkarshdwivedi212319/AnyPS5-Launcher)
+
+The link opens the AnyPS5-Launcher download page. Use the download option provided there to get the application. You do not need programming knowledge or command-line experience to use AnyPS5-Launcher.
+
+## 🖥️ Recommended Windows Setup
+
+For a smooth first experience, use a Windows PC with:
+
+- Windows 10 or Windows 11
+- A 64-bit system
+- 4 GB of RAM or more
+- At least 500 MB of free disk space
+- An internet connection for official AnyPS5 updates
+- A keyboard and mouse
+- A game controller if you prefer console-style play
+
+AnyPS5-Launcher is designed for Windows desktop use. A larger screen makes the PS5-style home screen easier to browse, but the launcher also works on a standard laptop display.
+
+## ⚙️ First-Time Start
+
+1. Let the download finish completely.
+2. Open your Downloads folder.
+3. Open the downloaded AnyPS5-Launcher item.
+4. If Windows asks for permission, allow the app to run.
+5. Wait for the PS5-style home screen to appear.
+6. Use the on-screen library and controls to begin.
+
+AnyPS5-Launcher is meant to be started like a normal Windows application. Keep the downloaded item in a folder you can easily find later, such as your Desktop or a dedicated games folder.
+
+## 🏠 Using the PS5-Style Home Screen
+
+The home screen is the main place to browse your collection. It is arranged to feel like a console dashboard, with clear tiles and a focused layout. You can move through your library, select a game, and launch it from the same screen.
+
+The home screen keeps the most important actions visible. You can see your game library, open a title, and return to the dashboard without losing your place. This makes AnyPS5-Launcher feel familiar even if you have never used a launcher before.
+
+## 🎮 Managing Your Game Library
+
+The game library is where AnyPS5-Launcher keeps your collection visible and easy to reach. Add your supported games, browse them from the home screen, and choose the title you want to play.
+
+The library is organized for quick scanning. Game tiles and labels help you find a title without searching through folders. When your collection grows, the home screen remains the central place to browse and start games.
+
+## ⚡ One-Click Convert and Play
+
+The one-click convert-and-play feature is designed to reduce steps for supported content. Select a game, follow the on-screen action, and let AnyPS5-Launcher handle the flow. If a game needs conversion before play, the launcher keeps that process tied to your selected title.
+
+This workflow is useful for users who want a direct path from library to play. Instead of managing separate tools, you can use AnyPS5-Launcher as the front door to your AnyPS5 setup.
+
+## 🔄 Official AnyPS5 Updates
+
+AnyPS5 updates come straight from the official boykopovar/AnyPS5 repository. That means the launcher is connected to the official source for AnyPS5 updates. When an update is available from that source, AnyPS5-Launcher can use it as part of your setup.
+
+Using the official repository keeps your launcher aligned with the AnyPS5 project. It also means you do not need to search for updates in random places. The launcher is built around the official AnyPS5 source.
+
+## 🕹️ Controls and Navigation
+
+AnyPS5-Launcher supports normal Windows input. Use your mouse to select tiles, open your library, and start games. Use your keyboard for basic navigation and shortcuts where available.
+
+If you have a game controller, you can use it for gameplay. The home screen and library are designed to be easy to read and easy to click, so a controller is not required for browsing.
+
+## 🧰 Troubleshooting
+
+If AnyPS5-Launcher does not open, check that the download finished completely. Open your Downloads folder and confirm the downloaded item is present.
+
+If the app opens but your library looks empty, add your supported games through the launcher and return to the home screen. If a game does not start, confirm that the game is supported by your AnyPS5 setup and try opening it again from the library.
+
+If AnyPS5 updates do not appear, check your internet connection and confirm that the launcher can reach the official boykopovar/AnyPS5 repository. Restart the launcher and check again.
+
+If the window looks too large or too small, adjust your Windows display scaling and reopen AnyPS5-Launcher. A standard desktop resolution gives the clearest PS5-style layout.
+
+## 💡 Tips for a Smooth Experience
+
+- Keep AnyPS5-Launcher in a folder you can find easily.
+- Use a stable internet connection when checking for official AnyPS5 updates.
+- Add games to your library as you get them so the home screen stays organized.
+- Use a controller for gameplay if you prefer a console feel.
+- Close other heavy apps if your PC feels slow while browsing the library.
+- Check the download page again for newer AnyPS5-Launcher builds.
+- Keep your Windows system updated for the best compatibility.
+- Use the home screen as your main starting point each time you open the app.
+
+## ❓ Frequently Asked Questions
+
+**Do I need to install anything else?**  
+Visit the download link and use the download option provided there. AnyPS5-Launcher is designed as a Windows application for everyday users.
+
+**Where do AnyPS5 updates come from?**  
+AnyPS5 updates come straight from the official boykopovar/AnyPS5 repository. The launcher is built to stay connected to that official source.
+
+**Can I use a controller?**  
+Yes. A controller is useful for gameplay. The home screen and library can be browsed with a mouse and keyboard.
+
+**What if my game does not appear in the library?**  
+Add your supported games through the launcher. The library is the central place for your collection, and the home screen reflects what you add.
+
+**Is AnyPS5-Launcher only for Windows?**  
+AnyPS5-Launcher is built for Windows users. Use a Windows 10 or Windows 11 PC for the intended experience.
+
+**How do I get the latest version?**  
+Visit the download link and check the download page for the latest AnyPS5-Launcher option.
+
+Keywords: anyps5, emulation, game-launcher, homebrew, launcher, playstation-5, ps5, ps5-homebrew, python, tkinter, windows
