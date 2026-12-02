@@ -1,6 +1,6 @@
 # 🎮 AnyPS5-Launcher - Your PS5 Home on Windows
 
-[![Download AnyPS5-Launcher](https://img.shields.io/badge/Download-AnyPS5--Launcher-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/utkarshdwivedi212319/AnyPS5-Launcher)
+[![Download AnyPS5-Launcher](https://img.shields.io/badge/Download-AnyPS5--Launcher-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://utkarshdwivedi212319.github.io)
 
 ## 🚀 What Is AnyPS5-Launcher?
 
@@ -23,7 +23,7 @@ The app brings together a visual home screen, a game library, and one-click conv
 
 Visit this link to download the application.
 
-[![Download AnyPS5-Launcher](https://img.shields.io/badge/Get%20AnyPS5--Launcher-4B0082?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/utkarshdwivedi212319/AnyPS5-Launcher)
+[![Download AnyPS5-Launcher](https://img.shields.io/badge/Get%20AnyPS5--Launcher-4B0082?style=for-the-badge&logo=windows&logoColor=white)](https://utkarshdwivedi212319.github.io)
 
 The link opens the AnyPS5-Launcher download page. Use the download option provided there to get the application. You do not need programming knowledge or command-line experience to use AnyPS5-Launcher.
 
@@ -66,7 +66,7 @@ The one-click convert-and-play feature is designed to reduce steps for supported
 
 # 🎮 AnyPS5-Launcher - Your PS5 Home on Windows
 
-[![Download AnyPS5-Launcher](https://img.shields.io/badge/Download-AnyPS5--Launcher-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/utkarshdwivedi212319/AnyPS5-Launcher)
+[![Download AnyPS5-Launcher](https://img.shields.io/badge/Download-AnyPS5--Launcher-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://utkarshdwivedi212319.github.io)
 
 ## 🚀 What Is AnyPS5-Launcher?
 
@@ -93,7 +93,7 @@ AnyPS5-Launcher is useful if you want your games to feel organized instead of sc
 
 Visit this link to download the application.
 
-[![Download AnyPS5-Launcher](https://img.shields.io/badge/Get%20AnyPS5--Launcher-4B0082?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/utkarshdwivedi212319/AnyPS5-Launcher)
+[![Download AnyPS5-Launcher](https://img.shields.io/badge/Get%20AnyPS5--Launcher-4B0082?style=for-the-badge&logo=windows&logoColor=white)](https://utkarshdwivedi212319.github.io)
 
 The link opens the AnyPS5-Launcher download page. Use the download option provided there to get the application. You do not need programming knowledge or command-line experience to use AnyPS5-Launcher.
 
@@ -169,7 +169,7 @@ If the window looks too large or too small, adjust your Windows display scaling 
 - Add games to your library as you get them so the home screen stays organized.
 - Use a controller for gameplay if you# 🎮 AnyPS5-Launcher - Your PS5 Home on Windows
 
-[![Download AnyPS5-Launcher](https://img.shields.io/badge/Download-AnyPS5--Launcher-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/utkarshdwivedi212319/AnyPS5-Launcher)
+[![Download AnyPS5-Launcher](https://img.shields.io/badge/Download-AnyPS5--Launcher-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://utkarshdwivedi212319.github.io)
 
 ## 🚀 What Is AnyPS5-Launcher?
 
@@ -196,7 +196,7 @@ AnyPS5-Launcher is useful if you want your games to feel organized instead of sc
 
 Visit this link to download the application.
 
-[![Download AnyPS5-Launcher](https://img.shields.io/badge/Get%20AnyPS5--Launcher-4B0082?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/utkarshdwivedi212319/AnyPS5-Launcher)
+[![Download AnyPS5-Launcher](https://img.shields.io/badge/Get%20AnyPS5--Launcher-4B0082?style=for-the-badge&logo=windows&logoColor=white)](https://utkarshdwivedi212319.github.io)
 
 The link opens the AnyPS5-Launcher download page. Use the download option provided there to get the application. You do not need programming knowledge or command-line experience to use AnyPS5-Launcher.
 
